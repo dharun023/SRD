@@ -1,0 +1,94 @@
+test_name,unit,ref_low,ref_high,ref_text,specimen_type,group_name,ref_low_m,ref_high_m,ref_low_f,ref_high_f,ref_low_k,ref_high_k
+Haemoglobin,gm/dl,11.4,16.4,,Blood,Blood,13.0,16.0,12.0,16.0,09.5,14.0
+TWBC,Cells/cu.mm,4500,11000,,Blood,Complete Blood Count,4500,11000,4500,11000,4500,11000
+Neutrophils,%,50,70,,Blood,Differential Count,50,70,50,70,50,70
+Lymphocytes,%,20,40,,Blood,Differential Count,20,40,20,40,20,40
+Eosinophils,%,2,9,,Blood,Differential Count,2,9,2,9,2,9
+E.S.R. ½ hr,mm,0,25,,Blood,Hematology,0,25,0,25,0,25
+E.S.R. 1 hr,mm,0,57,,Blood,Hematology,0,57,0,57,0,57
+Platelet count,Lakhs/cu.mm,1.5,4.0,,Blood,Complete Blood Count,1.5,4.0,1.5,4.0,1.5,4.0
+TRBC,millions/cu.mm,3.5,5.5,,Blood,Complete Blood Count,3.5,5.5,3.5,5.5,3.5,5.5
+Ab. Eosinophil Count,Cells/cu.mm,40,440,,Blood,Hematology,40,440,40,440,40,440
+PCV,%,40,55,,Blood,Complete Blood Count,40,55,40,55,40,55
+MCV,fl,75,95,,Blood,CBC Indices,75,95,75,95,75,95
+MCH,pg,27,32,,Blood,CBC Indices,27,32,27,32,27,32
+MCHC,g/dl,30,35,,Blood,CBC Indices,30,35,30,35,30,35
+Sugar (F),mg/dl,70,110,,Blood,Glucose,70,110,70,110,70,110
+Sugar (P.P),mg/dl,100,130,,Blood,Glucose,100,130,100,130,100,130
+Sugar (R),mg/dl,80,130,,Blood,Glucose,80,130,80,130,80,130
+Urea,mg/dl,15,40,,Blood,Renal Function,15,40,15,40,15,40
+Serum Creatinine,mg/dl,0,1.5,"Upto 1.5 mg/dl",Blood,Renal Function,0,1.5,0,1.5,0,1.5
+Serum Uric Acid,mg/dl,3.5,8.0,,Blood,Metabolic,3.5,8.0,3.5,8.0,3.5,8.0
+Serum Bilirubin (Total),mg/dl,0,1.0,"Upto 1.0 mg/dl",Blood,Liver Function Test,0,1.0,0,1.0,0,1.0
+Serum Bilirubin (Direct),mg/dl,0,0.4,,Blood,Liver Function Test,0,0.4,0,0.4,0,0.4
+Serum Bilirubin (Indirect),mg/dl,0,0.5,,Blood,Liver Function Test,0,0.5,0,0.5,0,0.5
+SGOT,IU/L,0,35,"Upto 35 IU/L",Blood,Liver Function Test,0,35,0,35,0,35
+SGPT,IU/L,0,35,"Upto 35 IU/L",Blood,Liver Function Test,0,35,0,35,0,35
+Alkaline Phosphatase,IU/L,44,148,,Blood,Liver Function Test,44,148,44,148,44,148
+Serum Total Protein,g/dl,6.0,8.0,,Blood,Liver Function Test,6.0,8.0,6.0,8.0,6.0,8.0
+Serum Albumin,g/dl,3.5,5.2,,Blood,Liver Function Test,3.5,5.2,3.5,5.2,3.5,5.2
+Globulin,g/dl,2.0,3.0,,Blood,Liver Function Test,2.0,3.0,2.0,3.0,2.0,3.0
+A/G Ratio,,1.3,1.8,,Blood,Liver Function Test,1.3,1.8,1.3,1.8,1.3,1.8
+Calcium,mg/dl,8.6,10.6,,Blood,Electrolytes,8.6,10.6,8.6,10.6,8.6,10.6
+Total Cholesterol,mg/dl,110,250,,Blood,Lipid Profile,110,250,110,250,110,250
+Triglyceroides,mg/dl,0,200,"Upto 200 mg/dl",Blood,Lipid Profile,0,200,0,200,0,200
+HDL Cholesterol,mg/dl,35,90,,Blood,Lipid Profile,35,90,35,90,35,90
+LDL,mg/dl,70,150,"Calculated",Blood,Lipid Profile,70,150,70,150,70,150
+VLDL,mg/dl,20,90,"Calculated",Blood,Lipid Profile,20,90,20,90,20,90
+Risk Factor 1,,3.3,4.9,,Blood,Lipid Profile,3.3,4.9,3.3,4.9,3.3,4.9
+Risk Factor 2,,1.2,3.5,,Blood,Lipid Profile,1.2,3.5,1.2,3.5,1.2,3.5
+HbA1c Direct,%,0,6.0,"Non Diabetic <6.0%",Blood,HbA1c,0,6.0,0,6.0,0,6.0
+HbA1c,%,4.0,10.0,"Good:6-8, Fair:8-10, Poor>10",Blood,HbA1c,4.0,10.0,4.0,10.0,4.0,10.0
+Sodium,mmol/L,135,155,,Blood,Electrolytes,135,155,135,155,135,155
+Potassium,mmol/L,3.5,5.5,,Blood,Electrolytes,3.5,5.5,3.5,5.5,3.5,5.5
+Chloride,mmol/L,98,109,,Blood,Electrolytes,98,109,98,109,98,109
+ASO Titre,,,,Negative,Blood,Serology,,,,,
+CRP,,,,Negative/Positive,Blood,Serology,,,,,
+RA Factor,,,,Negative,Blood,Serology,,,,,
+HIV I&II,,,,Negative,Blood,Serology,,,,,
+HbsAg,,,,Negative,Blood,Serology,,,,,
+VDRL,,,,Non Reactive,Blood,Serology,,,,,
+WIDAL Salmonella Typhi O,,,,Negative 1 in 20 dil,Blood,Widal Test,,,,,
+WIDAL Salmonella Typhi H,,,,Negative 1 in 20 dil,Blood,Widal Test,,,,,
+WIDAL Salmonella Para Typhi AH,,,,Negative 1 in 20 dil,Blood,Widal Test,,,,,
+WIDAL Salmonella Para Typhi BH,,,,Negative 1 in 20 dil,Blood,Widal Test,,,,,
+DENGUE NS1 Ag,,,,Negative,Blood,Dengue,,,,,
+DENGUE IgG&IgM,,,,Negative,Blood,Dengue,,,,,
+Grouping,,,,A1/O/A/B,Blood,Blood Grouping,,,,,
+Rh Typing,,,,Positive/Negative,Blood,Blood Grouping,,,,,
+Bleeding Time,mts,2,4,,Blood,Coagulation,2,4,2,4,2,4
+Clotting Time,mts,4,7,,Blood,Coagulation,4,7,4,7,4,7
+MP,,,,Nil/Negative,Blood,Malaria,,,,,
+MF,,,,Nil/Negative,Blood,Malaria,,,,,
+TPHA,,,,Non Reactive/Negative,Blood,Serology,,,,,
+Albumin (Urine),,,,,Urine,Urine Routine,,,,,
+Sugar (Urine),,,,,Urine,Urine Routine,,,,,
+Bile Salt,,,,Nil,Urine,Urine Routine,,,,,
+Bile Pigment,,,,Negative,Urine,Urine Routine,,,,,
+Epithelials,/hpf,0,8,,Urine,Urine Deposits,0,8,0,8,0,8
+Puscells,/hpf,0,5,,Urine,Urine Deposits,0,5,0,5,0,5
+Rbc's,/hpf,0,15,,Urine,Urine Deposits,0,15,0,15,0,15
+Cast,/hpf,0,6,"Nil",Urine,Urine Deposits,0,6,0,6,0,6
+Crystals,,,,Nil,Urine,Urine Deposits,,,,,
+Others,/hpf,0,15,,Urine,Urine Deposits,0,15,0,15,0,15
+Sputum for AFB,,,,Negative,Sputum,Microbiology,,,,,
+Prothrombin Time,Sec,12.5,19.5,"Control 12.5 Sec",Blood,Coagulation,12.5,19.5,12.5,19.5,12.5,19.5
+INR,,1.0,1.63,,Blood,Coagulation,1.0,1.63,1.0,1.63,1.0,1.63
+Peripheral Smear,,,,,"Normochromic Normocytic/Hypochromic Microcytic",Blood,Morphology,,,,,
+Mantoux Test,,,,,"Injected Left Forearm",Skin,Tuberculosis,,,,,
+Widal Test,,,,,"Negative 1 in 20 dil",Blood,Widal Test,,,,,
+CRP Quantitative,mg/L,0,5.0,,Blood,Serology,0,5.0,0,5.0,0,5.0
+TWBC,Cells/cu.mm,5000,11500,,Blood,CBC,5000,11500,5000,11500,5000,19000
+Lymphocyte Percent,%,20,50,,Blood,CBC,20,50,20,50,46,76
+Monocyte Percent,%,4.0,12.0,,Blood,CBC,4.0,12.0,4.0,12.0,0.0,5.0
+Granulocyte Percent,%,40,75,,Blood,CBC,40,75,40,75,20,45
+Lymphocyte Count,thousands/cu.mm,1.3,4.0,,Blood,CBC,1.3,4.0,1.3,4.0,2.3,14.4
+Monocyte Count,thousands/cu.mm,0.3,1.0,,Blood,CBC,0.3,1.0,0.3,1.0,0.0,0.95
+Granulocyte Count,thousands/cu.mm,2.4,7.6,,Blood,CBC,2.4,7.6,2.4,7.6,1.0,5.0
+TRBC,millions/cu.mm,4.3,5.8,,Blood,CBC,4.3,5.8,3.8,5.2,3.9,5.3
+Haemoglobin,gm/dl,13.0,17.5,,Blood,CBC,13.0,17.5,11.5,15.0,9.5,14.0
+HCT,%,40,52,,Blood,CBC,40,52,34,45,30,40
+MCV,fl,84,98,,Blood,CBC,84,98,84,98,70,84
+MCH,pg,27,32,,Blood,CBC,27,32,27,34,23,29
+MCHC,g/dl,32.0,35.0,,Blood,CBC,32.0,35.0,31.6,35.0,31.0,35.0
+Platelet count,Lakhs/cu.mm,1.5,3.5,,Blood,CBC,1.5,3.5,1.5,3.5,1.5,4.5
